@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Rumble Viewer Count for OBS Studio | GOAT</title>
+
+<meta name="description" content="Display your live Rumble viewer count in OBS Studio with GOAT. Free Windows streaming software with a live viewer counter, stream monitoring and local text-file integration.">
+
+<link rel="canonical" href="https://latviangoatstudio.github.io/Goat/rumble-viewer-count.html">
+
+<style>
+:root {
+    --green: #85ce32;
+    --background: #0e1310;
+    --panel: #151e17;
+    --text: #edf3ee;
+    --muted: #aab9ad;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 6%;
+    border-bottom: 1px solid #29382c;
+}
+
+header a {
+    color: var(--green);
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(ellipse at top,
+        #203b1b, #0e1310 75%);
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+h2 { color: var(--green); }
+
+p { color: var(--muted); }
+
+.hero p {
+    max-width: 760px;
+    margin: 20px auto;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--green);
+    color: #101510;
+    padding: 14px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px 5px;
+}
+
+.button:hover { background: #a0e44d; }
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: var(--panel);
+    border: 1px solid #29382c;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 28px;
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+li { margin-bottom: 10px; }
+
+code {
+    color: var(--green);
+    overflow-wrap: anywhere;
+}
+
+a { color: var(--green); }
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    border-top: 1px solid #29382c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="./">🐐 GOAT</a>
+</header>
+
+<div class="hero">
+    <p style="color:#85ce32;letter-spacing:3px;">
+        CREATED BY A STREAMER, FOR STREAMERS
+    </p>
+
+    <h1>Free Rumble Viewer Count for OBS Studio</h1>
+
+    <p>
+        Display your live Rumble viewer count directly
+        in OBS Studio with GOAT, a free and independent
+        streaming companion for Windows.
+    </p>
+
+    <a class="button"
+       href="https://github.com/LatvianGoatStudio/Goat/releases">
+        Download GOAT for Free
+    </a>
+
+    <p>No subscription. No GOAT account required.</p>
+</div>
+
+<main>
+
+<section>
+    <h2>Live Rumble Viewer Counter</h2>
+
+    <p>
+        GOAT retrieves live viewer information through
+        the Rumble API and displays it in a dedicated
+        stream control dashboard.
+    </p>
+
+    <ul>
+        <li>Live Rumble viewer count</li>
+        <li>Latest follower and subscriber information</li>
+        <li>Local text-file output for OBS Studio</li>
+        <li>Customizable viewer count appearance in OBS</li>
+        <li>Five supported interface languages</li>
+    </ul>
+
+    <img src="01_Dashboard.gif"
+         alt="GOAT Rumble live viewer count and streaming dashboard">
+
+    <p>Demonstration using simulated stream data.</p>
+</section>
+
+<section>
+    <h2>How to Display Rumble Viewer Count in OBS</h2>
+
+    <ol>
+        <li>Download GOAT from the official GitHub repository.</li>
+        <li>Extract the complete ZIP archive.</li>
+        <li>Install the Microsoft .NET 8 Runtime if required.</li>
+        <li>Launch goat.exe.</li>
+        <li>Configure your Rumble API credentials and start the bot.</li>
+        <li>Open OBS Studio and add a Text (GDI+) source.</li>
+        <li>Enable the Read from file option.</li>
+        <li>Select the generated viewer count text file.</li>
+        <li>Customize the font, color, size and position in OBS.</li>
+    </ol>
+
+    <p>GOAT provides viewer count text files including:</p>
+
+    <ul>
+        <li><code>rumble-viewers.txt</code></li>
+        <li><code>viewercount.txt</code></li>
+    </ul>
+
+    <p>
+        Detailed configuration instructions are included
+        in the downloadable packages.
+    </p>
+</section>
+
+<section>
+    <h2>More Than a Rumble Viewer Counter</h2>
+
+    <p>GOAT also includes additional streaming tools:</p>
+
+    <ul>
+        <li>Customizable Rumble follower and subscriber alerts</li>
+        <li>Live chat overlay for OBS Studio</li>
+        <li>Local AI-powered text-to-speech</li>
+        <li>Interactive giveaways</li>
+        <li>Goat Race community game</li>
+        <li>Visual raid announcements</li>
+    </ul>
+
+    <a class="button" href="./">Explore All GOAT Features</a>
+</section>
+
+<section>
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Is the Rumble viewer counter free?</h3>
+    <p>
+        Yes. GOAT is free-to-use proprietary software
+        without recurring subscription costs.
+    </p>
+
+    <h3>Does GOAT work with OBS Studio?</h3>
+    <p>
+        Yes. GOAT provides local text files and browser
+        overlays that can be integrated into OBS Studio.
+    </p>
+
+    <h3>Can I customize my Rumble viewer count overlay?</h3>
+    <p>
+        Yes. OBS Studio allows you to customize the
+        font, color, size and position of your viewer
+        count text source.
+    </p>
+
+    <h3>Do I need Rumble API credentials?</h3>
+    <p>
+        Yes, live stream monitoring requires valid Rumble
+        API credentials. GOAT also includes a preview mode
+        for exploring its interface without connecting
+        a Rumble account.
+    </p>
+
+    <h3>Does GOAT require a separate account?</h3>
+    <p>
+        No. GOAT runs locally on your Windows computer.
+        No additional GOAT account is required.
+    </p>
+</section>
+
+<section style="text-align:center;">
+    <h2>Download Your Free Rumble Viewer Counter</h2>
+
+    <p>GOAT v0.5.6 Developer Preview · Windows · Freeware</p>
+
+    <a class="button"
+       href="https://github.com/LatvianGoatStudio/Goat/releases">
+        Download GOAT
+    </a>
+
+    <p>
+        Available with German or English local TTS.
+        Both editions include the same streaming features.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>Developed by LatvianGoatStudio.</p>
+
+    <p>
+        GOAT is an independent third-party application
+        and is not affiliated with or endorsed by
+        Rumble or OBS Studio.
+    </p>
+
+    <a href="./">GOAT Homepage</a> |
+    <a href="https://github.com/LatvianGoatStudio/Goat">
+        GitHub
+    </a>
+</footer>
+
+</body>
+</html>
