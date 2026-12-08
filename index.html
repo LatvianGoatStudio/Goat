@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GOAT – Free Rumble Viewer Count, Stream Alerts & OBS Streaming Tools</title>
+
+<meta name="description" content="Free Rumble streaming tools for OBS Studio. Live viewer count, follower and subscriber alerts, chat overlays, local AI text-to-speech, giveaways and community games for Windows.">
+
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://latviangoatstudio.github.io/Goat/">
+
+<meta property="og:title" content="GOAT – Free Rumble Streaming Tools">
+<meta property="og:description" content="Your Rumble stream. Your tools. No subscription.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://latviangoatstudio.github.io/Goat/">
+<meta name="theme-color" content="#101510">
+
+<style>
+:root {
+    --green: #85cf32;
+    --background: #0c100e;
+    --panel: #151c17;
+    --border: #29372b;
+    --text: #edf2ed;
+    --muted: #a7b5a9;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.7;
+}
+a { color: var(--green); }
+a:hover { color: #b6ef79; }
+a:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 5px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 6%;
+    border-bottom: 1px solid var(--border);
+}
+.brand {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: var(--green);
+}
+nav a {
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 14px;
+}
+.hero {
+    padding: 90px 20px;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at top, #20391b, #0c100e 70%
+    );
+}
+.eyebrow {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+h1 {
+    font-size: clamp(48px, 10vw, 100px);
+    line-height: 1.1;
+    margin: 20px 0;
+    letter-spacing: 8px;
+}
+h2 {
+    font-size: clamp(24px, 4vw, 36px);
+    line-height: 1.3;
+}
+.hero h2 { margin: 12px 0; }
+.hero p {
+    max-width: 760px;
+    margin: 20px auto;
+    color: var(--muted);
+    font-size: 18px;
+}
+.button {
+    display: inline-block;
+    background: var(--green);
+    color: #101510;
+    padding: 13px 25px;
+    margin: 8px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 750;
+}
+.button:hover {
+    background: #a4e45e;
+    color: #101510;
+}
+.secondary {
+    background: transparent;
+    border: 1px solid var(--green);
+    color: var(--green);
+}
+.version {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 20px;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 24px;
+}
+.intro { text-align: center; }
+.intro p {
+    max-width: 780px;
+    margin: auto;
+    color: var(--muted);
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 340px), 1fr)
+    );
+    gap: 25px;
+    margin: 40px 0;
+}
+.card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+.card h2 {
+    font-size: 23px;
+    color: var(--green);
+    margin-top: 0;
+}
+.card p, .card li { color: var(--muted); }
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    margin-top: 12px;
+}
+.section {
+    padding: 35px 0;
+    border-top: 1px solid var(--border);
+}
+.downloads {
+    text-align: center;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px 20px;
+}
+details {
+    background: var(--panel);
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+summary {
+    cursor: pointer;
+    font-weight: 650;
+}
+details p { color: var(--muted); }
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+}
+footer a { margin: 0 8px; }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="brand">🐐 GOAT</div>
+    <div>
+        <a href="#features">Features</a>
+        <a href="#setup">Setup</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/LatvianGoatStudio/Goat">GitHub</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="eyebrow">
+        Created by a streamer, for streamers
+    </div>
+
+    <h1>GOAT</h1>
+
+    <h2>Free Rumble Streaming Tools for OBS Studio</h2>
+
+    <p>
+        Live viewer count. Custom stream alerts.
+        Chat overlays. Local AI-powered text-to-speech.
+        Interactive community games.
+        Everything in one independent Windows application.
+    </p>
+
+    <a class="button" href="#download">
+        Download GOAT
+    </a>
+
+    <a class="button secondary" href="#features">
+        Explore Features
+    </a>
+
+    <div class="version">
+        v0.5.6 Developer Preview · Windows · Freeware
+    </div>
+
+    <p>
+        No subscription. No GOAT account.
+        No additional cloud-based TTS fees.
+    </p>
+</header>
+
+<main class="container">
+
+<section class="intro" id="features">
+    <div class="eyebrow">Your stream. Your tools.</div>
+    <h2>Built for Rumble Streamers</h2>
+    <p>
+        GOAT brings practical streaming features to Rumble
+        creators using OBS Studio, without requiring
+        another paid streaming software subscription.
+    </p>
+</section>
+
+<div class="features">
+
+<article class="card" id="viewer-count">
+    <h2>Rumble Viewer Count</h2>
+    <p>
+        Monitor your live Rumble viewer count, latest
+        follower and latest subscriber from a central
+        streaming dashboard.
+    </p>
+    <p>
+        Display your viewer count directly in OBS Studio
+        using a local text-file source.
+    </p>
+    <img src="01_Dashboard.gif"
+         alt="GOAT Rumble live viewer count and streaming dashboard for OBS Studio"
+         loading="lazy">
+</article>
+
+<article class="card" id="stream-alerts">
+    <h2>Rumble Stream Alerts</h2>
+    <p>
+        Create customizable follower and subscriber
+        alerts for your Rumble livestream.
+    </p>
+    <p>
+        Use your own alert media and audio with local
+        browser-based OBS overlays.
+    </p>
+    <img src="02_Alerts.gif"
+         alt="Custom Rumble follower and subscriber stream alerts for OBS Studio"
+         loading="lazy">
+</article>
+
+<article class="card" id="tts">
+    <h2>Local AI Text-to-Speech</h2>
+    <p>
+        Free local neural speech synthesis powered by
+        Kokoro and ONNX Runtime.
+    </p>
+    <p>
+        Adjustable speed and volume, dedicated TTS Manager,
+        OBS playback testing and chat-based !tts.
+        No external TTS service required.
+    </p>
+    <img src="05_Local_TTS.gif"
+         alt="Local Kokoro AI text-to-speech for Rumble streaming"
+         loading="lazy">
+    <p>
+        <a href="06_TTS_Original_Audio.mp4">
+            Watch demonstration with original audio
+        </a>
+    </p>
+</article>
+
+<article class="card" id="chat-overlay">
+    <h2>Rumble Chat Overlay</h2>
+    <p>
+        Display your Rumble live chat directly on your
+        livestream with a local OBS browser source.
+    </p>
+    <p>
+        GOAT also provides text-file outputs for viewers,
+        followers and subscribers.
+    </p>
+    <ul>
+        <li>Live chat overlay</li>
+        <li>Viewer count text source</li>
+        <li>Latest follower text source</li>
+        <li>Latest subscriber text source</li>
+        <li>Visual raid announcements</li>
+    </ul>
+</article>
+
+<article class="card">
+    <h2>Goat Race</h2>
+    <p>
+        Bring additional entertainment to your Rumble
+        livestream with an interactive community race.
+    </p>
+    <img src="03_Goat_Race.gif"
+         alt="GOAT interactive Goat Race community game for Rumble"
+         loading="lazy">
+</article>
+
+<article class="card">
+    <h2>Rumble Giveaways</h2>
+    <p>
+        Manage interactive community giveaways from
+        the GOAT Control Center and display them
+        through an OBS overlay.
+    </p>
+    <img src="04_Giveaway.gif"
+         alt="Rumble giveaway tool and OBS giveaway overlay"
+         loading="lazy">
+</article>
+
+</div>
+
+<p style="color:var(--muted);font-size:13px;">
+    Feature demonstrations use simulated stream events
+    in a local preview environment.
+</p>
+
+<section class="section" id="setup">
+    <h2>How to Connect Rumble to OBS with GOAT</h2>
+
+    <ol>
+        <li>Download your preferred GOAT edition.</li>
+        <li>Extract the complete ZIP archive.</li>
+        <li>Install the Microsoft .NET 8 Runtime if required.</li>
+        <li>Launch goat.exe.</li>
+        <li>Configure your Rumble API and cookie if needed.</li>
+        <li>Start the bot.</li>
+        <li>Configure your OBS sources using the included guide.</li>
+    </ol>
+
+    <p>
+        <a href="https://dotnet.microsoft.com/download/dotnet/8.0">
+            Official Microsoft .NET 8 Runtime download
+        </a>
+    </p>
+
+    <h3>How to add a Rumble viewer count to OBS Studio</h3>
+
+    <p>
+        Start GOAT and configure your Rumble API credentials.
+        In OBS Studio, add a text source, enable the option
+        to read from a file and select the viewer count
+        text file generated by GOAT.
+    </p>
+
+    <p>
+        Detailed instructions are included in every
+        download package.
+    </p>
+</section>
+
+<section class="downloads" id="download">
+    <div class="eyebrow">Free Download</div>
+    <h2>Get GOAT v0.5.6</h2>
+
+    <p>
+        Developer Preview · Windows · Microsoft .NET 8 Runtime
+    </p>
+
+    <a class="button"
+       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.6/GOAT_v0.5.6_EN.zip">
+        English Edition
+    </a>
+
+    <a class="button"
+       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.6/GOAT_v0.5.6_DE.zip">
+        German Edition
+    </a>
+
+    <p>
+        Both editions include the same streaming features.
+        The bundled TTS voice differs.
+    </p>
+
+    <p>
+        Five interface languages:<br>
+        English · German · French · Russian · Simplified Chinese
+    </p>
+
+    <p>
+        <a href="https://github.com/LatvianGoatStudio/Goat/releases">
+            View release information
+        </a>
+        ·
+        <a href="https://github.com/LatvianGoatStudio/Goat#privacy-and-security">
+            Security information and checksums
+        </a>
+    </p>
+</section>
+
+<section class="section" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>
+            How can I display my Rumble viewer count in OBS?
+        </summary>
+        <p>
+            GOAT generates a local viewer count text file
+            that can be added to OBS Studio as a text source.
+        </p>
+    </details>
+
+    <details>
+        <summary>
+            How do I add Rumble stream alerts to OBS?
+        </summary>
+        <p>
+            GOAT provides customizable follower and subscriber
+            alerts through local browser overlays.
+            Setup instructions are included in the download.
+        </p>
+    </details>
+
+    <details>
+        <summary>
+            Is there a free Rumble chat overlay?
+        </summary>
+        <p>
+            Yes. GOAT includes a local Rumble live chat
+            overlay for OBS Studio.
+        </p>
+    </details>
+
+    <details>
+        <summary>
+            Can I use Rumble TTS without a cloud subscription?
+        </summary>
+        <p>
+            GOAT generates speech locally using Kokoro
+            and ONNX Runtime. No additional cloud-based
+            TTS fees are required.
+        </p>
+    </details>
+
+    <details>
+        <summary>Is GOAT free?</summary>
+        <p>
+            Yes. GOAT is free-to-use proprietary software.
+            No GOAT account or subscription is required.
+        </p>
+    </details>
+
+    <details>
+        <summary>
+            Can I test GOAT without going live on Rumble?
+        </summary>
+        <p>
+            Yes. GOAT includes a local preview mode
+            without requiring a connected Rumble account.
+        </p>
+    </details>
+
+    <details>
+        <summary>Does GOAT automatically raid other streams?</summary>
+        <p>
+            No. The current raid feature provides a visual
+            announcement. Actual Rumble raids must be
+            initiated manually.
+        </p>
+    </details>
+</section>
+
+<section class="section">
+    <h2>Privacy, Security and Development</h2>
+
+    <p>
+        GOAT runs locally on your Windows computer.
+        Rumble API access is read-only.
+        Credentials are stored in local configuration files
+        and are not encrypted. Never share these files,
+        cookies or API credentials.
+    </p>
+
+    <p>
+        GOAT is currently a Developer Preview.
+        Bugs, limitations and compatibility issues may occur.
+    </p>
+
+    <p>
+        Both release archives received one VirusTotal
+        detection during release preparation.
+        VirusTotal results are not a guarantee of software safety.
+        Reports and SHA-256 checksums are available
+        in the GitHub project documentation.
+    </p>
+
+    <p>
+        GOAT is free-to-use proprietary software,
+        developed with AI assistance.
+        Bundled third-party components remain subject
+        to their respective licenses.
+    </p>
+
+    <p>
+        <a href="https://github.com/LatvianGoatStudio/Goat">
+            Full documentation and licensing information
+        </a>
+    </p>
+</section>
+
+<section class="section intro">
+    <h2>Independent. Local. Free.</h2>
+
+    <p>
+        Created to give streamers access to practical
+        streaming tools without recurring software costs.
+    </p>
+
+    <p>
+        Developed by <strong>LatvianGoatStudio</strong>.
+    </p>
+
+    <a class="button secondary"
+       href="https://github.com/LatvianGoatStudio/Goat/issues">
+        Report an Issue
+    </a>
+
+    <a class="button secondary"
+       href="https://github.com/LatvianGoatStudio/Goat/discussions">
+        Community Discussions
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <div class="brand">🐐 GOAT</div>
+
+    <p>
+        Created by a streamer, for streamers.
+    </p>
+
+    <p>
+        <a href="https://rumble.com/user/LatvianGoat">Rumble</a>
+        <a href="https://www.twitch.tv/LatvianGoat">Twitch</a>
+        <a href="https://www.youtube.com/@LatvianGoat">YouTube</a>
+        <a href="https://github.com/LatvianGoatStudio/Goat">GitHub</a>
+    </p>
+
+    <p>
+        GOAT is an independent third-party application
+        and is not affiliated with or endorsed by
+        Rumble or OBS Studio.
+    </p>
+
+    <p>© 2026 LatvianGoatStudio</p>
+</footer>
+
+</body>
+</html>
