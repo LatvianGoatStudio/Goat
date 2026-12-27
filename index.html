@@ -15,6 +15,7 @@
 <meta property="og:description" content="Your Rumble stream. Your tools. No subscription.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://latviangoatstudio.github.io/Goat/">
+<meta property="og:image" content="https://latviangoatstudio.github.io/Goat/GOAT_Dashboard_v057.png">
 <meta name="theme-color" content="#101510">
 
 <style>
@@ -121,6 +122,9 @@ h2 {
     margin: auto;
     padding: 35px 24px;
 }
+.dashboard-preview { margin: 30px auto; max-width: 1100px; }
+.dashboard-preview img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
+.checksum { overflow-wrap: anywhere; font-size: 13px; }
 .intro { text-align: center; }
 .intro p {
     max-width: 780px;
@@ -276,7 +280,7 @@ footer a { margin: 0 8px; }
     </a>
 
     <div class="version">
-        v0.5.6 Developer Preview · Windows · Freeware
+        v0.5.7 Developer Preview · Windows · Freeware
     </div>
 
     <p>
@@ -296,6 +300,10 @@ footer a { margin: 0 8px; }
         another paid streaming software subscription.
     </p>
 </section>
+
+<figure class="dashboard-preview">
+    <img src="GOAT_Dashboard_v057.png" alt="GOAT v0.5.7 Rumble streaming dashboard with integrated live chat" decoding="async">
+</figure>
 
 <div class="features">
 
@@ -352,7 +360,7 @@ footer a { margin: 0 8px; }
 </article>
 
 <article class="card" id="chat-overlay">
-    <h2>Rumble Chat Overlay</h2>
+    <h2>Rumble Live Chat &amp; OBS Overlay</h2>
     <p>
         Display your Rumble live chat directly on your
         livestream with a local OBS browser source.
@@ -362,7 +370,9 @@ footer a { margin: 0 8px; }
         followers and subscribers.
     </p>
     <ul>
-        <li>Live chat overlay</li>
+        <li>Integrated live chat in the dashboard</li>
+        <li>Transparent OBS chat overlay with up to five messages</li>
+        <li>Automatic text wrapping, standard emoji support and 40-second display duration</li>
         <li>Viewer count text source</li>
         <li>Latest follower text source</li>
         <li>Latest subscriber text source</li>
@@ -419,6 +429,9 @@ footer a { margin: 0 8px; }
         </a>
     </p>
 
+    <h3>How to add Rumble live chat to OBS Studio</h3>
+    <p>Start the GOAT bot and add a Browser Source in OBS using <code>http://localhost:8765/rumble-chat.html</code>. Rumble-specific emotes are not yet supported.</p>
+
     <h3>How to add a Rumble viewer count to OBS Studio</h3>
 
     <p>
@@ -436,19 +449,19 @@ footer a { margin: 0 8px; }
 
 <section class="downloads" id="download">
     <div class="eyebrow">Free Download</div>
-    <h2>Get GOAT v0.5.6</h2>
+    <h2>Get GOAT v0.5.7</h2>
 
     <p>
         Developer Preview · Windows · Microsoft .NET 8 Runtime
     </p>
 
     <a class="button"
-       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.6/GOAT_v0.5.6_EN.zip">
+       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.7/GOAT_v0.5.7_EN.zip">
         English Edition
     </a>
 
     <a class="button"
-       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.6/GOAT_v0.5.6_DE.zip">
+       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.7/GOAT_v0.5.7_DE.zip">
         German Edition
     </a>
 
@@ -463,11 +476,11 @@ footer a { margin: 0 8px; }
     </p>
 
     <p>
-        <a href="https://github.com/LatvianGoatStudio/Goat/releases">
+        <a href="https://github.com/LatvianGoatStudio/Goat/releases/tag/v0.5.7">
             View release information
         </a>
         ·
-        <a href="https://github.com/LatvianGoatStudio/Goat#privacy-and-security">
+        <a href="#security">
             Security information and checksums
         </a>
     </p>
@@ -546,7 +559,7 @@ footer a { margin: 0 8px; }
     </details>
 </section>
 
-<section class="section">
+<section class="section" id="security">
     <h2>Privacy, Security and Development</h2>
 
     <p>
@@ -563,12 +576,17 @@ footer a { margin: 0 8px; }
     </p>
 
     <p>
-        Both release archives received one VirusTotal
-        detection during release preparation.
-        VirusTotal results are not a guarantee of software safety.
-        Reports and SHA-256 checksums are available
-        in the GitHub project documentation.
+        Both v0.5.7 archives received a single detection from Bkav Pro.
+        A false positive is suspected but not independently confirmed.
+        GOAT is unsigned. VirusTotal results are not a guarantee of software safety.
     </p>
+
+    <p><strong>English Edition — SHA-256</strong><br>
+        <code class="checksum">0f4d3b24a366a079a987531211e76408bc41c929b0295c59fd3d8d571a478437</code><br>
+        <a href="https://www.virustotal.com/gui/file/0f4d3b24a366a079a987531211e76408bc41c929b0295c59fd3d8d571a478437">VirusTotal report (1/68 detections at release)</a></p>
+    <p><strong>German Edition — SHA-256</strong><br>
+        <code class="checksum">94e305a43a9079d7068ba668954ab9833aad1a9ca1c002c6cf5c4be73e76a429</code><br>
+        <a href="https://www.virustotal.com/gui/file/94e305a43a9079d7068ba668954ab9833aad1a9ca1c002c6cf5c4be73e76a429">VirusTotal report (1/64 detections at release)</a></p>
 
     <p>
         GOAT is free-to-use proprietary software,
