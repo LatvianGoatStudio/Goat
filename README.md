@@ -2,7 +2,7 @@
 
 **Created by a streamer, for streamers.**
 
-`v0.5.7 Developer Preview` · `Windows` · `Freeware`
+`v0.5.8 Developer Preview` · `Windows` · `Freeware`
 
 GOAT is a free, independently developed streaming companion designed specifically for Rumble content creators using OBS Studio.
 
@@ -13,30 +13,34 @@ GOAT combines these streaming tools, stream monitoring and interactive community
 No subscription. No GOAT account required.
 No additional cloud-based TTS fees.
 
-![GOAT v0.5.7 Rumble streaming dashboard with integrated live chat](GOAT_Dashboard_v057.png)
+Product illustrations are promotional visualizations and may differ from the actual interface.
+
+![GOAT v0.5.8 Rumble streaming dashboard with integrated live chat](01_Dashboard.png)
 
 [Visit the official GOAT website](https://latviangoatstudio.github.io/Goat/)
 
 ---
 
-## 🆕 What's New in GOAT v0.5.7
+## 🆕 What's New in GOAT v0.5.8
 
-- Integrated Rumble live chat directly into the dashboard
-- Transparent live chat overlay for OBS Studio
-- Automatic message wrapping and standard emoji support
-- Improved dashboard design
-- Improved dashboard settings persistence
+- Automatic local chat translation with selectable target language
+- Dedicated bot account with encrypted cookie storage
+- Custom chat commands with configurable cooldowns
+- Automated greetings and scheduled chat messages
+- SSE-based live chat integration
+- Updated local Kokoro TTS Manager
+- Improved dashboard and bot controls
 
 ---
 
 ## 📥 Download Free Rumble Streaming Software
 
-GOAT v0.5.7 is available in two editions:
+GOAT v0.5.8 is available in two editions:
 
 | Edition | Included TTS model | Download |
 | --- | --- | --- |
-| German Edition | German voice | [Download DE – 300.66 MB](https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.7/GOAT_v0.5.7_DE.zip) |
-| English Edition | English voice | [Download EN – 72.08 MB](https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.7/GOAT_v0.5.7_EN.zip) |
+| German Edition | German voice | [Download DE – 312.31 MB](https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.8/GOAT_v0.5.8_DE.zip) |
+| English Edition | English voice | [Download EN – 83.73 MB](https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.8/GOAT_v0.5.8_EN.zip) |
 
 Both editions include the same streaming features and five interface languages:
 
@@ -44,7 +48,7 @@ English, German, French, Russian and Simplified Chinese.
 
 Documentation in all five languages is included.
 
-[View release notes](https://github.com/LatvianGoatStudio/Goat/releases/tag/v0.5.7)
+[View release notes](https://github.com/LatvianGoatStudio/Goat/releases/tag/v0.5.8)
 
 [View all available GOAT releases](https://github.com/LatvianGoatStudio/Goat/releases)
 
@@ -69,7 +73,9 @@ The Stream Control Center includes:
 - Visual raid announcements
 - Preview mode without Rumble API credentials
 
-![GOAT Rumble viewer count and streaming dashboard for OBS Studio](01_Dashboard.gif)
+![GOAT settings and connection controls](06_Settings.png)
+
+![GOAT live event log](07_Event_Log.png)
 
 ### How to display your Rumble viewer count in OBS
 
@@ -97,13 +103,13 @@ GOAT provides local browser-based alerts that can be integrated into OBS Studio.
 
 Personalize your Rumble stream alerts without requiring an additional paid alert service.
 
-![Custom Rumble follower and subscriber stream alerts for OBS Studio](02_Alerts.gif)
+![Custom Rumble follower and subscriber stream alerts for OBS Studio](03_Alerts.png)
 
 ---
 
 ## 💬 Rumble Live Chat and Chat Overlay for OBS Studio
 
-GOAT v0.5.7 allows you to monitor your Rumble live chat directly within the GOAT dashboard and display chat messages on your stream using a transparent local browser overlay.
+GOAT v0.5.8 allows you to monitor your Rumble live chat directly within the GOAT dashboard and display chat messages on your stream using a transparent local browser overlay.
 
 - Integrated live chat in the dashboard
 - Transparent OBS chat overlay
@@ -129,11 +135,30 @@ Rumble-specific chat emotes are not currently supported.
 
 ---
 
+## 🤖 Rumble Chat Bot and Automatic Local Translation
+
+GOAT v0.5.8 introduces optional chat automation through a dedicated Rumble bot account.
+
+- Local automatic chat translation with a selectable target language
+- Custom chat commands and configurable global cooldowns
+- Automated stream greetings and interval messages
+- Encrypted bot cookie storage using Windows DPAPI
+
+Run `Setup-Translation.cmd` before using automatic translation. Translation setup may require additional downloads. Chat commands and translations can operate in the waiting lobby; greetings and interval messages are intended for live streams only.
+
+These features are in developer preview and may have startup or message delivery limitations.
+
+![GOAT bot account and local chat automation](05_Bot_Automation.png)
+
+---
+
 ## 🐐 Goat Race – Interactive Rumble Community Game
 
 Give your community something fun to participate in.
 
 Goat Race is an interactive community game designed to bring additional entertainment to your Rumble livestream.
+
+![GOAT community controls](04_Community.png)
 
 ![GOAT interactive Goat Race community game for Rumble streamers](03_Goat_Race.gif)
 
@@ -163,7 +188,7 @@ GOAT allows Rumble streamers to use local AI-powered text-to-speech (TTS) withou
 - Voice preview and OBS playback testing
 - Chat-based !tts functionality
 
-![Local Kokoro AI text-to-speech manager for Rumble and OBS Studio](05_Local_TTS.gif)
+![Local Kokoro AI text-to-speech manager for Rumble and OBS Studio](02_TTS_Manager.png)
 
 [Watch the original TTS demonstration with audio](06_TTS_Original_Audio.mp4)
 
@@ -231,7 +256,7 @@ Yes. GOAT includes a transparent local Rumble live chat overlay for OBS Studio.
 
 ### Can I read my Rumble live chat without opening my stream in a browser?
 
-Yes. GOAT v0.5.7 includes an integrated live chat directly within the dashboard.
+Yes. GOAT v0.5.8 includes an integrated live chat directly within the dashboard.
 
 ### Can I use text-to-speech on Rumble without paying for a cloud TTS service?
 
@@ -259,9 +284,9 @@ Yes. GOAT includes a local preview mode that allows users to explore its feature
 
 GOAT runs locally on your Windows computer.
 
-Rumble API access is read-only.
+Rumble API monitoring is read-only. The optional bot account can send chat messages using its authenticated session.
 
-Rumble credentials are stored in local configuration files and are not encrypted.
+The dedicated bot account cookie is stored locally using Windows DPAPI. Other Rumble credentials may be stored in unencrypted local configuration files.
 
 Chat history may be stored locally.
 
@@ -269,16 +294,16 @@ Never share your personal configuration files, cookies or API credentials.
 
 ### VirusTotal Reports
 
-The GOAT v0.5.7 release archives have been submitted to VirusTotal for publicly accessible security analysis.
+The GOAT v0.5.8 release archives have been submitted to VirusTotal for publicly accessible security analysis.
 
 | Edition | Release scan result | Report |
 | --- | --- | --- |
-| German | 1/64 detections | [VirusTotal – DE](https://www.virustotal.com/gui/file/94e305a43a9079d7068ba668954ab9833aad1a9ca1c002c6cf5c4be73e76a429) |
-| English | 1/68 detections | [VirusTotal – EN](https://www.virustotal.com/gui/file/0f4d3b24a366a079a987531211e76408bc41c929b0295c59fd3d8d571a478437) |
+| German | 1/64 detections | [VirusTotal – DE](https://www.virustotal.com/gui/file/b89b3d56acfbc5877bfe8c655e2ebda6360239d61712fd871b3fd0c5b4653af6) |
+| English | 1/64 detections | [VirusTotal – EN](https://www.virustotal.com/gui/file/eea3b35ee17b4717c0305e0e08019ea02195f58b1e35e08702dc49526dae5dd5) |
 
-Both archives received a single detection from Bkav Pro during release preparation on December 27, 2026.
+Both archives received a single detection from Bkav Pro during release preparation on December 31, 2026.
 
-Detection name: `W32.Malware.2A32B69`
+Detection name: `W32.Malware.C67FDD50`
 
 This is suspected to be a false positive but has not been independently confirmed.
 
@@ -290,15 +315,15 @@ GOAT is currently not digitally signed. Windows SmartScreen may display an unkno
 
 German Edition:
 
-`94e305a43a9079d7068ba668954ab9833aad1a9ca1c002c6cf5c4be73e76a429`
+`b89b3d56acfbc5877bfe8c655e2ebda6360239d61712fd871b3fd0c5b4653af6`
 
 English Edition:
 
-`0f4d3b24a366a079a987531211e76408bc41c929b0295c59fd3d8d571a478437`
+`eea3b35ee17b4717c0305e0e08019ea02195f58b1e35e08702dc49526dae5dd5`
 
 You can verify your downloaded archive using Windows PowerShell:
 
-`Get-FileHash .\GOAT_v0.5.7_EN.zip -Algorithm SHA256`
+`Get-FileHash .\GOAT_v0.5.8_EN.zip -Algorithm SHA256`
 
 For the German edition, replace EN with DE.
 
@@ -308,9 +333,9 @@ For the German edition, replace EN with DE.
 
 GOAT is an actively developed independent project.
 
-Version 0.5.7 is a Developer Preview.
+Version 0.5.8 is a Developer Preview.
 
-Bugs, limitations and compatibility issues may occur.
+Bugs, limitations and compatibility issues may occur. Initial translation delivery and automated greetings require further testing.
 
 The current raid feature provides a visual announcement.
 The actual Rumble raid must be initiated manually.
