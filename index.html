@@ -6,7 +6,7 @@
 
 <title>GOAT – Free Rumble Viewer Count, Stream Alerts & OBS Streaming Tools</title>
 
-<meta name="description" content="Free Rumble streaming tools for OBS Studio. Live viewer count, follower and subscriber alerts, chat overlays, local AI text-to-speech, giveaways and community games for Windows.">
+<meta name="description" content="Free Rumble streaming tools for OBS Studio. Live viewer count, follower and subscriber alerts, chat overlays, local chat translation, bot automation, AI text-to-speech, giveaways and community games for Windows.">
 
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://latviangoatstudio.github.io/Goat/">
@@ -15,7 +15,7 @@
 <meta property="og:description" content="Your Rumble stream. Your tools. No subscription.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://latviangoatstudio.github.io/Goat/">
-<meta property="og:image" content="https://latviangoatstudio.github.io/Goat/GOAT_Dashboard_v057.png">
+<meta property="og:image" content="https://latviangoatstudio.github.io/Goat/01_Dashboard.png">
 <meta name="theme-color" content="#101510">
 
 <style>
@@ -267,6 +267,7 @@ footer a { margin: 0 8px; }
     <p>
         Live viewer count. Custom stream alerts.
         Chat overlays. Local AI-powered text-to-speech.
+        Automatic local chat translation. Chat bot automation.
         Interactive community games.
         Everything in one independent Windows application.
     </p>
@@ -280,12 +281,12 @@ footer a { margin: 0 8px; }
     </a>
 
     <div class="version">
-        v0.5.7 Developer Preview · Windows · Freeware
+        v0.5.8 Developer Preview · Windows · Freeware
     </div>
 
     <p>
         No subscriptions. No GOAT account.
-        No cloud dependency for text-to-speech.
+        Local text-to-speech and chat translation after setup.
     </p>
 </header>
 
@@ -302,7 +303,7 @@ footer a { margin: 0 8px; }
 </section>
 
 <figure class="dashboard-preview">
-    <img src="GOAT_Dashboard_v057.png" alt="GOAT v0.5.7 Rumble streaming dashboard with integrated live chat" decoding="async">
+    <img src="01_Dashboard.png" alt="GOAT v0.5.8 Rumble streaming dashboard presentation" decoding="async">
 </figure>
 
 <div class="features">
@@ -318,7 +319,7 @@ footer a { margin: 0 8px; }
         Display your viewer count directly in OBS Studio
         using a local text-file source.
     </p>
-    <img src="01_Dashboard.gif"
+    <img src="01_Dashboard.png"
          alt="GOAT Rumble live viewer count and streaming dashboard for OBS Studio"
          loading="lazy">
 </article>
@@ -333,7 +334,7 @@ footer a { margin: 0 8px; }
         Use your own alert media and audio with local
         browser-based OBS overlays.
     </p>
-    <img src="02_Alerts.gif"
+    <img src="03_Alerts.png"
          alt="Custom Rumble follower and subscriber stream alerts for OBS Studio"
          loading="lazy">
 </article>
@@ -349,7 +350,7 @@ footer a { margin: 0 8px; }
         OBS playback testing and chat-based !tts.
         No external TTS service required.
     </p>
-    <img src="05_Local_TTS.gif"
+    <img src="02_TTS_Manager.png"
          alt="Local Kokoro AI text-to-speech for Rumble streaming"
          loading="lazy">
     <p>
@@ -380,6 +381,20 @@ footer a { margin: 0 8px; }
     </ul>
 </article>
 
+<article class="card" id="chat-automation">
+    <h2>Rumble Chat Bot &amp; Local Translation</h2>
+    <p>Automatically translate incoming chat messages locally into a selectable target language. Use a dedicated bot account to send translations and manual chat messages.</p>
+    <p>Configure custom commands, cooldowns, optional stream greetings and scheduled messages. SSE-based live chat integration is included.</p>
+    <img src="05_Bot_Automation.png" alt="GOAT chat bot automation and local translation controls" loading="lazy">
+</article>
+
+<article class="card" id="settings">
+    <h2>Settings &amp; Event Log</h2>
+    <p>Manage your streaming configuration and review bot events for troubleshooting.</p>
+    <img src="06_Settings.png" alt="GOAT settings presentation" loading="lazy">
+    <img src="07_Event_Log.png" alt="GOAT event log presentation" loading="lazy">
+</article>
+
 <article class="card">
     <h2>Goat Race</h2>
     <p>
@@ -398,6 +413,7 @@ footer a { margin: 0 8px; }
         the GOAT Control Center and display them
         through an OBS overlay.
     </p>
+    <img src="04_Community.png" alt="GOAT community tools presentation" loading="lazy">
     <img src="04_Giveaway.gif"
          alt="Rumble giveaway tool and OBS giveaway overlay"
          loading="lazy">
@@ -406,8 +422,7 @@ footer a { margin: 0 8px; }
 </div>
 
 <p style="color:var(--muted);font-size:13px;">
-    Feature demonstrations use simulated stream events
-    in a local preview environment.
+    Presentation images are illustrative. Feature demonstrations use simulated stream events in a local preview environment.
 </p>
 
 <section class="section" id="setup">
@@ -419,6 +434,7 @@ footer a { margin: 0 8px; }
         <li>Install the Microsoft .NET 8 Runtime if required.</li>
         <li>Launch goat.exe.</li>
         <li>Configure your Rumble API and cookie if needed.</li>
+        <li>For automatic translation, run <code>Setup-Translation.cmd</code> and complete the additional downloads if required.</li>
         <li>Start the bot.</li>
         <li>Configure your OBS sources using the included guide.</li>
     </ol>
@@ -449,20 +465,20 @@ footer a { margin: 0 8px; }
 
 <section class="downloads" id="download">
     <div class="eyebrow">Free Download</div>
-    <h2>Get GOAT v0.5.7</h2>
+    <h2>Get GOAT v0.5.8</h2>
 
     <p>
         Developer Preview · Windows · Microsoft .NET 8 Runtime
     </p>
 
     <a class="button"
-       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.7/GOAT_v0.5.7_EN.zip">
-        English Edition
+       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.8/GOAT_v0.5.8_EN.zip">
+        English Edition · 83.73 MB
     </a>
 
     <a class="button"
-       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.7/GOAT_v0.5.7_DE.zip">
-        German Edition
+       href="https://github.com/LatvianGoatStudio/Goat/releases/download/v0.5.8/GOAT_v0.5.8_DE.zip">
+        German Edition · 312.31 MB
     </a>
 
     <p>
@@ -476,7 +492,7 @@ footer a { margin: 0 8px; }
     </p>
 
     <p>
-        <a href="https://github.com/LatvianGoatStudio/Goat/releases/tag/v0.5.7">
+        <a href="https://github.com/LatvianGoatStudio/Goat/releases/tag/v0.5.8">
             View release information
         </a>
         ·
@@ -564,29 +580,26 @@ footer a { margin: 0 8px; }
 
     <p>
         GOAT runs locally on your Windows computer.
-        Rumble API access is read-only.
-        Credentials are stored in local configuration files
-        and are not encrypted. Never share these files,
-        cookies or API credentials.
+        Rumble API access is read-only; the optional dedicated bot account can send chat messages. Its cookie is stored locally using Windows DPAPI encryption. Other credentials may be stored in unencrypted local configuration files. Never share these files, cookies or API credentials.
     </p>
 
     <p>
         GOAT is currently a Developer Preview.
-        Bugs, limitations and compatibility issues may occur.
+        Bugs, limitations and compatibility issues may occur. Initial translation delivery and automated greetings require further testing.
     </p>
 
     <p>
-        Both v0.5.7 archives received a single detection from Bkav Pro.
+        Both v0.5.8 archives were scanned on December 31, 2026 and received a single detection from Bkav Pro (W32.Malware.C67FDD50). Microsoft Defender reported no detection.
         A false positive is suspected but not independently confirmed.
-        GOAT is unsigned. VirusTotal results are not a guarantee of software safety.
+        GOAT is unsigned and Windows SmartScreen may display a warning. VirusTotal results are not a guarantee of software safety.
     </p>
 
     <p><strong>English Edition — SHA-256</strong><br>
-        <code class="checksum">0f4d3b24a366a079a987531211e76408bc41c929b0295c59fd3d8d571a478437</code><br>
-        <a href="https://www.virustotal.com/gui/file/0f4d3b24a366a079a987531211e76408bc41c929b0295c59fd3d8d571a478437">VirusTotal report (1/68 detections at release)</a></p>
+        <code class="checksum">eea3b35ee17b4717c0305e0e08019ea02195f58b1e35e08702dc49526dae5dd5</code><br>
+        <a href="https://www.virustotal.com/gui/file/eea3b35ee17b4717c0305e0e08019ea02195f58b1e35e08702dc49526dae5dd5">VirusTotal report (1/64 detections at release)</a></p>
     <p><strong>German Edition — SHA-256</strong><br>
-        <code class="checksum">94e305a43a9079d7068ba668954ab9833aad1a9ca1c002c6cf5c4be73e76a429</code><br>
-        <a href="https://www.virustotal.com/gui/file/94e305a43a9079d7068ba668954ab9833aad1a9ca1c002c6cf5c4be73e76a429">VirusTotal report (1/64 detections at release)</a></p>
+        <code class="checksum">b89b3d56acfbc5877bfe8c655e2ebda6360239d61712fd871b3fd0c5b4653af6</code><br>
+        <a href="https://www.virustotal.com/gui/file/b89b3d56acfbc5877bfe8c655e2ebda6360239d61712fd871b3fd0c5b4653af6">VirusTotal report (1/64 detections at release)</a></p>
 
     <p>
         GOAT is free-to-use proprietary software,
